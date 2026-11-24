@@ -12,15 +12,15 @@ Catálogo gerado automaticamente dos repositórios públicos de @lordbasex.
 
 | Repositório | Descrição | Linguagem | Estrelas | Último push |
 | --- | --- | --- | ---: | --- |
-| [LordOS](https://github.com/lordbasex/LordOS) | LordOS — a free, fast and secure GNU/Linux distribution based on Debian, with its own desktop environment: display server and Wayland compositor in C, a React UI engine on QuickJS, and private native apps. | C | 560 | 2026-11-23 |
+| [LordOS](https://github.com/lordbasex/LordOS) | LordOS — a free, fast and secure GNU/Linux distribution based on Debian, with its own desktop environment: display server and Wayland compositor in C, a React UI engine on QuickJS, and private native apps. | C | 564 | 2026-11-24 |
+| [lordbasex](https://github.com/lordbasex/lordbasex) | Sem descrição | Python | 1 | 2026-11-23 |
 | [LordOS-wallpapers](https://github.com/lordbasex/LordOS-wallpapers) | Moving wallpapers for LordOS, downloaded on demand, with credits | - | 0 | 2026-11-23 |
-| [lordbasex](https://github.com/lordbasex/lordbasex) | Sem descrição | Python | 1 | 2026-11-22 |
 | [go-link-desk](https://github.com/lordbasex/go-link-desk) | Remote desktop from the browser: a portable host app streams the screen over WebRTC; the viewer only needs a browser. | Go | 4 | 2026-11-03 |
 | [go-link-tangoos](https://github.com/lordbasex/go-link-tangoos) | TangoOS: open-source NAS on Debian 13 with a macOS-style web desktop, managed over WebRTC. Part of go-link. | Go | 0 | 2026-10-16 |
 | [go-link-console](https://github.com/lordbasex/go-link-console) | go-link Console: play classic arcade games online with friends, straight from the browser. Your computer runs MAME (libretro) and streams video, sound and voice over WebRTC; friends join with a link and a PIN, no ROMs needed. Go + Pion + React. | TypeScript | 14 | 2026-10-16 |
 | [golink-hd](https://github.com/lordbasex/golink-hd) | go-link HD: a deterministic 2D game engine in portable C99 with its own small API, for games made with Willy Maker | C | 1 | 2026-10-16 |
 | [go-link](https://github.com/lordbasex/go-link) | go-link project ecosystem: the index at go-link.org. The arcade game project moved to github.com/lordbasex/go-link-console (console.go-link.org). | HTML | 0 | 2026-10-15 |
-| [signalhub](https://github.com/lordbasex/signalhub) | Generic WebRTC signaling server in Go: device pairing codes, rooms, invitations and ephemeral TURN credentials. | Go | 0 | 2026-10-09 |
+| [signalhub](https://github.com/lordbasex/signalhub) | Generic WebRTC signaling server in Go: device pairing codes, rooms, invitations and ephemeral TURN credentials. | Go | 1 | 2026-10-09 |
 | [macdub](https://github.com/lordbasex/macdub) | Real-time offline dubbing for macOS — capture any app, transcribe, translate and speak locally. | Swift | 15 | 2026-09-24 |
 | [golang-examples](https://github.com/lordbasex/golang-examples) | Go Lang - Examples | Go | 5 | 2026-08-08 |
 | [citadel-of-sand](https://github.com/lordbasex/citadel-of-sand) | Citadel of Sand | JavaScript | 1 | 2026-07-05 |
@@ -62,7 +62,7 @@ Catálogo gerado automaticamente dos repositórios públicos de @lordbasex.
 | [jarvis](https://github.com/lordbasex/jarvis) | J.A.R.V.I.S for automating your daily tasks using Claude Code | - | 0 | 2026-08-05 |
 | [AsteriskVoiceBridge](https://github.com/lordbasex/AsteriskVoiceBridge) | An AI framework for Asterisk using ARI and External Media | - | 0 | 2025-08-25 |
 | [astro-landing-page](https://github.com/lordbasex/astro-landing-page) | Free Landing page template using Astro v5, Typescript and Tailwind v4 | - | 0 | 2025-03-23 |
-| [go-ssh-tunnel](https://github.com/lordbasex/go-ssh-tunnel) | Golang SSH 隧道 | - | 0 | 2021-07-14 |
+| [go-ssh-tunnel](https://github.com/lordbasex/go-ssh-tunnel) | Golang SSH 隧道 | - | 1 | 2021-07-14 |
 | [agi](https://github.com/lordbasex/agi) | Asterisk AGI library for Go (golang) | Go | 0 | 2021-07-13 |
 | [publicaciones](https://github.com/lordbasex/publicaciones) | Publicaciones varias | - | 0 | 2021-05-24 |
 | [docker-coturn](https://github.com/lordbasex/docker-coturn) | Coturn TURN server as Docker image | - | 0 | 2018-04-16 |
