@@ -2,19 +2,20 @@
 
 Catálogo generado automáticamente de los repositorios públicos de @lordbasex.
 
-**Repositorios públicos: 52**
+**Repositorios públicos: 53**
 
 [Repositorios de GitHub (en vivo)](https://github.com/lordbasex?tab=repositories) | [Volver al perfil](README.es.md)
 
 > Las descripciones mantienen el idioma original de cada repositorio. GitHub Actions actualiza esta página; no la edites a mano.
 
-## Proyectos propios (37)
+## Proyectos propios (38)
 
 | Repositorio | Descripción | Lenguaje | Estrellas | Último push |
 | --- | --- | --- | ---: | --- |
-| [LordOS](https://github.com/lordbasex/LordOS) | LordOS — a free, fast and secure GNU/Linux distribution based on Debian, with its own desktop environment: display server and Wayland compositor in C, a React UI engine on QuickJS, and private native apps. | C | 568 | 2026-11-25 |
-| [lordbasex](https://github.com/lordbasex/lordbasex) | Sin descripción | Python | 1 | 2026-11-24 |
-| [LordOS-wallpapers](https://github.com/lordbasex/LordOS-wallpapers) | Moving wallpapers for LordOS, downloaded on demand, with credits | - | 0 | 2026-11-23 |
+| [lordos-theme-kit](https://github.com/lordbasex/lordos-theme-kit) | Create LordOS desktop styles (themes) with Claude Code | JavaScript | 0 | 2026-11-26 |
+| [LordOS](https://github.com/lordbasex/LordOS) | LordOS — a free, fast and secure GNU/Linux distribution based on Debian, with its own desktop environment: display server and Wayland compositor in C, a React UI engine on QuickJS, and private native apps. | C | 568 | 2026-11-26 |
+| [LordOS-wallpapers](https://github.com/lordbasex/LordOS-wallpapers) | Moving wallpapers for LordOS, downloaded on demand, with credits | - | 1 | 2026-11-25 |
+| [lordbasex](https://github.com/lordbasex/lordbasex) | Sin descripción | Python | 1 | 2026-11-25 |
 | [go-link-desk](https://github.com/lordbasex/go-link-desk) | Remote desktop from the browser: a portable host app streams the screen over WebRTC; the viewer only needs a browser. | Go | 4 | 2026-11-03 |
 | [go-link-tangoos](https://github.com/lordbasex/go-link-tangoos) | TangoOS: open-source NAS on Debian 13 with a macOS-style web desktop, managed over WebRTC. Part of go-link. | Go | 0 | 2026-10-16 |
 | [go-link-console](https://github.com/lordbasex/go-link-console) | go-link Console: play classic arcade games online with friends, straight from the browser. Your computer runs MAME (libretro) and streams video, sound and voice over WebRTC; friends join with a link and a PIN, no ROMs needed. Go + Pion + React. | TypeScript | 15 | 2026-10-16 |
