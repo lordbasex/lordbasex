@@ -12,10 +12,10 @@ Catálogo gerado automaticamente dos repositórios públicos de @lordbasex.
 
 | Repositório | Descrição | Linguagem | Estrelas | Último push |
 | --- | --- | --- | ---: | --- |
-| [lordbasex](https://github.com/lordbasex/lordbasex) | Sem descrição | Python | 1 | 2026-11-30 |
-| [LordOS](https://github.com/lordbasex/LordOS) | LordOS — a free, fast and secure GNU/Linux distribution based on Debian, with its own desktop environment: display server and Wayland compositor in C, a React UI engine on QuickJS, and private native apps. | C | 576 | 2026-11-30 |
+| [LordOS](https://github.com/lordbasex/LordOS) | LordOS — a free, fast and secure GNU/Linux distribution based on Debian, with its own desktop environment: display server and Wayland compositor in C, a React UI engine on QuickJS, and private native apps. | C | 585 | 2026-12-03 |
+| [LordOS-themes-official](https://github.com/lordbasex/LordOS-themes-official) | Official desktop styles (themes) of LordOS: Flow, Classic, Workspaces, Celeste and Luna | JavaScript | 0 | 2026-12-03 |
+| [lordbasex](https://github.com/lordbasex/lordbasex) | Sem descrição | Python | 1 | 2026-12-02 |
 | [LordOS-themes-community](https://github.com/lordbasex/LordOS-themes-community) | Community desktop styles (themes) for LordOS: install them from Settings → Appearance | JavaScript | 0 | 2026-11-30 |
-| [LordOS-themes-official](https://github.com/lordbasex/LordOS-themes-official) | Official desktop styles (themes) of LordOS: Flow, Classic, Workspaces, Celeste and Luna | JavaScript | 0 | 2026-11-30 |
 | [lordos-theme-kit](https://github.com/lordbasex/lordos-theme-kit) | Create LordOS desktop styles (themes) with Claude Code | JavaScript | 0 | 2026-11-30 |
 | [LordOS-wallpapers](https://github.com/lordbasex/LordOS-wallpapers) | Moving wallpapers for LordOS, downloaded on demand, with credits | - | 1 | 2026-11-29 |
 | [go-link-desk](https://github.com/lordbasex/go-link-desk) | Remote desktop from the browser: a portable host app streams the screen over WebRTC; the viewer only needs a browser. | Go | 4 | 2026-11-03 |
@@ -24,7 +24,7 @@ Catálogo gerado automaticamente dos repositórios públicos de @lordbasex.
 | [golink-hd](https://github.com/lordbasex/golink-hd) | go-link HD: a deterministic 2D game engine in portable C99 with its own small API, for games made with Willy Maker | C | 1 | 2026-10-16 |
 | [go-link](https://github.com/lordbasex/go-link) | go-link project ecosystem: the index at go-link.org. The arcade game project moved to github.com/lordbasex/go-link-console (console.go-link.org). | HTML | 0 | 2026-10-15 |
 | [signalhub](https://github.com/lordbasex/signalhub) | Generic WebRTC signaling server in Go: device pairing codes, rooms, invitations and ephemeral TURN credentials. | Go | 1 | 2026-10-09 |
-| [macdub](https://github.com/lordbasex/macdub) | Real-time offline dubbing for macOS — capture any app, transcribe, translate and speak locally. | Swift | 16 | 2026-09-24 |
+| [macdub](https://github.com/lordbasex/macdub) | Real-time offline dubbing for macOS — capture any app, transcribe, translate and speak locally. | Swift | 17 | 2026-09-24 |
 | [golang-examples](https://github.com/lordbasex/golang-examples) | Go Lang - Examples | Go | 5 | 2026-08-08 |
 | [citadel-of-sand](https://github.com/lordbasex/citadel-of-sand) | Citadel of Sand | JavaScript | 1 | 2026-07-05 |
 | [docker](https://github.com/lordbasex/docker) | Docker | Shell | 57 | 2026-05-29 |
