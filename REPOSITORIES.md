@@ -12,8 +12,8 @@ Automatically generated catalog of publicly visible repositories owned by @lordb
 
 | Repository | Description | Language | Stars | Last push |
 | --- | --- | --- | ---: | --- |
-| [LordOS](https://github.com/lordbasex/LordOS) | LordOS — a free, fast and secure GNU/Linux distribution based on Debian, with its own desktop environment: display server and Wayland compositor in C, a React UI engine on QuickJS, and private native apps. | C | 600 | 2026-12-03 |
-| [lordbasex](https://github.com/lordbasex/lordbasex) | No description provided | Python | 1 | 2026-12-03 |
+| [lordbasex](https://github.com/lordbasex/lordbasex) | No description provided | Python | 1 | 2026-12-04 |
+| [LordOS](https://github.com/lordbasex/LordOS) | LordOS — a free, fast and secure GNU/Linux distribution based on Debian, with its own desktop environment: display server and Wayland compositor in C, a React UI engine on QuickJS, and private native apps. | C | 605 | 2026-12-03 |
 | [LordOS-themes-official](https://github.com/lordbasex/LordOS-themes-official) | Official desktop styles (themes) of LordOS: Flow, Classic, Workspaces, Celeste and Luna | JavaScript | 0 | 2026-12-03 |
 | [LordOS-themes-community](https://github.com/lordbasex/LordOS-themes-community) | Community desktop styles (themes) for LordOS: install them from Settings → Appearance | JavaScript | 0 | 2026-11-30 |
 | [lordos-theme-kit](https://github.com/lordbasex/lordos-theme-kit) | Create LordOS desktop styles (themes) with Claude Code | JavaScript | 0 | 2026-11-30 |
