@@ -12,9 +12,9 @@ Automatically generated catalog of publicly visible repositories owned by @lordb
 
 | Repository | Description | Language | Stars | Last push |
 | --- | --- | --- | ---: | --- |
-| [LordOS](https://github.com/lordbasex/LordOS) | LordOS — a free, fast and secure GNU/Linux distribution based on Debian, with its own desktop environment: display server and Wayland compositor in C, a React UI engine on QuickJS, and private native apps. | C | 669 | 2026-12-27 |
-| [LordOS-themes-official](https://github.com/lordbasex/LordOS-themes-official) | Official desktop styles (themes) of LordOS: Flow, Classic, Workspaces, Celeste and Luna | JavaScript | 1 | 2026-12-27 |
-| [lordbasex](https://github.com/lordbasex/lordbasex) | No description provided | Python | 1 | 2026-12-26 |
+| [LordOS](https://github.com/lordbasex/LordOS) | LordOS — a free, fast and secure GNU/Linux distribution based on Debian, with its own desktop environment: display server and Wayland compositor in C, a React UI engine on QuickJS, and private native apps. | C | 682 | 2026-12-29 |
+| [LordOS-themes-official](https://github.com/lordbasex/LordOS-themes-official) | Official desktop styles (themes) of LordOS: Flow, Classic, Workspaces, Celeste and Luna | JavaScript | 1 | 2026-12-29 |
+| [lordbasex](https://github.com/lordbasex/lordbasex) | No description provided | Python | 1 | 2026-12-27 |
 | [LordOS-bridge](https://github.com/lordbasex/LordOS-bridge) | LordOS-bridge: Android apps (and later Windows apps and games) for LordOS | C | 0 | 2026-12-24 |
 | [LordOS-themes-community](https://github.com/lordbasex/LordOS-themes-community) | Community desktop styles (themes) for LordOS: install them from Settings → Appearance | JavaScript | 0 | 2026-11-30 |
 | [lordos-theme-kit](https://github.com/lordbasex/lordos-theme-kit) | Create LordOS desktop styles (themes) with Claude Code | JavaScript | 0 | 2026-11-30 |
@@ -60,7 +60,7 @@ Automatically generated catalog of publicly visible repositories owned by @lordb
 | --- | --- | --- | ---: | --- |
 | [android_vendor_waydroid](https://github.com/lordbasex/android_vendor_waydroid) | No description provided | - | 0 | 2026-12-13 |
 | [Strata](https://github.com/lordbasex/Strata) | Qwen3.8-Flash-Next on any consumer hardware: one-click install for Windows / Linux. Strata inference engine, OpenAI/Anthropic API on localhost, optional image input. | - | 0 | 2026-11-11 |
-| [LinPad](https://github.com/lordbasex/LinPad) | LinPad — Linux for iPad. A real Linux desktop on the iPad: native windowed desktop with tiling and workspaces, real Linux apps (Firefox, VS Code, Thunar, VLC) as native windows, ARM64 JIT, GPU via Venus/Metal, keyboard + trackpad + touch. | - | 1 | 2026-10-22 |
+| [LinPad](https://github.com/lordbasex/LinPad) | LinPad — Linux for iPad. A real Linux desktop on the iPad: native windowed desktop with tiling and workspaces, real Linux apps (Firefox, VS Code, Thunar, VLC) as native windows, ARM64 JIT, GPU via Venus/Metal, keyboard + trackpad + touch. | - | 2 | 2026-10-22 |
 | [mame2003-plus-libretro](https://github.com/lordbasex/mame2003-plus-libretro) | Updated 2018 version of MAME (0.78) for libretro. with added game support plus many fixes and improvements | - | 0 | 2026-10-10 |
 | [rtp](https://github.com/lordbasex/rtp) | A Go implementation of RTP | - | 0 | 2026-10-07 |
 | [skills](https://github.com/lordbasex/skills) | The open agent skills tool - npx skills | - | 0 | 2026-08-08 |
